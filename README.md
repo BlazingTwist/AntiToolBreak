@@ -1,7 +1,7 @@
 # Anti Tool Break
 
 A Minecraft [Fabric](https://fabricmc.net/) mod stops you from breaking your tools.  
-Built for version 26.1
+Built for version 26.2
 
 [Curseforge release](https://www.curseforge.com/minecraft/mc-mods/anti-tool-break-fabric)  
 [Modrinth release](https://modrinth.com/mod/anti-tool-break)
